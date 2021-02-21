@@ -8,6 +8,6 @@ Supported languages:
 * English
 * Portuguese
 
-How to use: [manual]()
+How to use: [manual](https://github.com/AdrianoSiqueira/HashTools/wiki/How-to-use)
 
 Download page: [releases](https://github.com/AdrianoSiqueira/HashTools/releases)
