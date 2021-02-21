@@ -1,0 +1,1 @@
+[Back to home](https://github.com/AdrianoSiqueira/HashTools/wiki)
