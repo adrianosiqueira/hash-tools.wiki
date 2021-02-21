@@ -1,0 +1,2 @@
+- If the text to be calculated or verified matches the path of a valid file, this file will be used in place of the text.
+- Once started, the process cannot be paused or canceled. Even though the program closed, processing will continue until finished.
