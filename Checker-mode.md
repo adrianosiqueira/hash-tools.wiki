@@ -1,6 +1,6 @@
 This is the default operating mode, activated as soon as the program is started.
 
-![Checker mode]()
+![Checker mode](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/screenshots/screenshot-checker-mode.png)
 
 In this mode of operation, the first text field receives the path to the file,
 or the text, which will be checked.
@@ -17,10 +17,10 @@ compared to the official value, and a score will be assigned to this calculation
 This is done for each of the valid hashes that are calculated. At the end, the
 final score is computed, described in the item “Score”.
 
-![Process in progress]()
+![Process in progress](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/screenshots/screenshot-checker-running.png)
 
 When the process is in progress, the progress bar has the function of showing
 that the process is running. When the process is finished, the bar assumes the
 function of graphically showing the percentage of reliability.
 
-![Process finished]()
+![Process finished](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/screenshots/screenshot-checker-done.png)
