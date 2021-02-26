@@ -1,15 +1,15 @@
-**Manual**
+![Manual](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-manual-32.png) **Manual**
 
-[![]() Home](https://github.com/AdrianoSiqueira/HashTools/wiki)
+[Home](https://github.com/AdrianoSiqueira/HashTools/wiki)
 
-[![]() How it works](https://github.com/AdrianoSiqueira/HashTools/wiki/How-it-works)
+[How it works](https://github.com/AdrianoSiqueira/HashTools/wiki/How-it-works)
 
-**Operating modes**
+![Operating modes](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-gear-32.png) **Operating modes**
 
-[![]() Checker mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Checker-mode)
+[Checker mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Checker-mode)
 
-[![]() Generator mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Generator-mode)
+[Generator mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Generator-mode)
 
-**Important**
+![Important](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-atention-32.png) **Important**
 
-[![]() Known issues](https://github.com/AdrianoSiqueira/HashTools/wiki/Known-issues)
+[Known issues](https://github.com/AdrianoSiqueira/HashTools/wiki/Known-issues)
