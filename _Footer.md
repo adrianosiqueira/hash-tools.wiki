@@ -1,5 +1,3 @@
-[[Back to home]](https://github.com/AdrianoSiqueira/HashTools/wiki)
-
 **Find me**
 
 [![Facebook](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-facebook-32.png)](https://www.facebook.com/adriano.siqueira.1023611 "Facebook")
