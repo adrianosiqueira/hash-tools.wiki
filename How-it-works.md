@@ -12,8 +12,10 @@ text to each of the fields.
 
 The generator panel contains the algorithms used to generate the hashes. The
 operating modes are automatically switched according to the status of that panel.
-When the panel is closed, the program operates in “checker” mode. When open, it
-operates in “generator” mode. See more details in the section “Generator mode”.
+When the panel is closed, the program operates in **checker** mode. When open, it
+operates in **generator** mode. See more details in the sections
+[Checker mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Checker-mode)
+and [Generator mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Generator-mode).
 
 The function of the text fields, and the progress bar varies depending on the
 mode of operation.
