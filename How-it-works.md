@@ -10,10 +10,11 @@ selection wizard, activated by pressing the “open file” button, located in f
 of each field. The second is typing manually. The third is dragging a file or
 text to each of the fields.
 
-The generator panel contains the algorithms used to generate the hashes. The
-operating modes are automatically switched according to the status of that panel.
-When the panel is closed, the program operates in **checker** mode. When open, it
-operates in **generator** mode. See more details in the sections
+The generator panel contains the [algorithms](https://github.com/AdrianoSiqueira/HashTools/wiki/Supported-encryptions)
+used to generate the hashes. The operating modes are automatically switched
+according to the status of that panel. When the panel is closed, the program
+operates in **checker** mode. When open, it operates in **generator** mode.
+See more details in the sections
 [Checker mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Checker-mode)
 and [Generator mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Generator-mode).
 
