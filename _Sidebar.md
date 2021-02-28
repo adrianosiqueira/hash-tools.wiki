@@ -4,6 +4,8 @@
 
 [How it works](https://github.com/AdrianoSiqueira/HashTools/wiki/How-it-works)
 
+[Supported encryptions](https://github.com/AdrianoSiqueira/HashTools/wiki/Supported-encryptions)
+
 ---
 
 ![Operating modes](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-gear-32.png) **Operating modes**
