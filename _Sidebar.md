@@ -1,4 +1,5 @@
-![Manual](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-manual-32.png) **Manual**
+![Manual](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/manual.png)
+**Manual**
 
 [Home](https://github.com/AdrianoSiqueira/HashTools/wiki)
 
@@ -6,7 +7,8 @@
 
 ---
 
-![Operating modes](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-gear-32.png) **Operating modes**
+![Operating modes](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/three-gears.png)
+**Operating modes**
 
 [Checker mode](https://github.com/AdrianoSiqueira/HashTools/wiki/Checker-mode)
 
@@ -14,7 +16,8 @@
 
 ---
 
-![Important](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/icons/icon-atention-32.png) **Important**
+![Important](https://github.com/AdrianoSiqueira/Icons_Set/blob/main/32px/atention.png)
+**Important**
 
 [Supported encryptions](https://github.com/AdrianoSiqueira/HashTools/wiki/Supported-encryptions)
 
