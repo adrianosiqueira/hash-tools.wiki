@@ -3,7 +3,7 @@
 
 [Home](https://github.com/AdrianoSiqueira/HashTools/wiki)
 
-[How it works](https://github.com/AdrianoSiqueira/HashTools/wiki/How-it-works)
+[Language](https://github.com/AdrianoSiqueira/HashTools/wiki/Language)
 
 ---
 
