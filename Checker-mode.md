@@ -1,26 +1,11 @@
-This is the default operating mode, activated as soon as the program is started.
+This is the default execution mode, activated as soon as the program starts.
 
-![Checker mode](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/screenshots/screenshot-checker-mode.png)
+![Checker mode](https://raw.githubusercontent.com/AdrianoSiqueira/HashTools/master/.github/screenshots/screenshot-checker-mode.png "Checker mode")
 
-In this mode of operation, the first text field receives the path to the file,
-or the text, which will be checked.
+The first text field receives the full path to the file, or the text, that will be checked. The second receives the path to the official hashes file, or the hash directly.
 
-The second field receives the path to the file containing the official hashes,
-or it can also receive a hash directly.
+While the procedure is running, the interface will be blocked with an animation, once everything is finished, everything goes back to normal and the bar will indicate the level of data integrity. A section with more details can be expanded just below the bar.
 
-The algorithm used in the verification is automatically detected by analyzing
-the official hashes. Invalid hashes will be ignored. If no valid hash is
-detected, the process ends, and the percentage of reliability will be set to 0%.
+![Running state](https://raw.githubusercontent.com/AdrianoSiqueira/HashTools/master/.github/screenshots/screenshot-running.png "Running state")
 
-If there is at least one valid hash, it will be calculated. The result will be
-compared to the official value, and a score will be assigned to this calculation.
-This is done for each of the valid hashes that are calculated. At the end, the
-final score is computed, described in the item “Score”.
-
-![Process in progress](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/screenshots/screenshot-checker-running.png)
-
-When the process is in progress, the progress bar has the function of showing
-that the process is running. When the process is finished, the bar assumes the
-function of graphically showing the percentage of reliability.
-
-![Process finished](https://github.com/AdrianoSiqueira/HashTools/raw/master/.github/screenshots/screenshot-checker-done.png)
+Algorithms are automatically detected by analyzing official hashes, if no valid hash is found the procedure will not be executed.
