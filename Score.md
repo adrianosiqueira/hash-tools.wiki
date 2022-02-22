@@ -1,4 +1,4 @@
-The reliability calculation implements a scores based logic, given according to
+The reliability calculation implements a score based logic, given according to
 the level of coincidence between the generated values and the expected values.
 If the results match perfectly, a value of 1 will be given for this calculation.
 If the results are differentiated only by uppercase and lowercase letters, the
